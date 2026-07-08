@@ -75,13 +75,103 @@ TravelRecommendation/
 
 ## 🚀 Running locally
 
+### Clone the Repository
+
 ```bash
+git clone https://github.com/NovaPulse-2025/TravelRecommendation.git
 cd TravelRecommendation
+```
+
+### Create a Virtual Environment
+
+**Windows**
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
+
+### Run the Application
+
+```bash
 python app.py
 ```
 
-Then open **http://127.0.0.1:5000** in your browser.
+Open:
+
+```
+http://127.0.0.1:5000
+```
+## ☁️ PythonAnywhere Deployment
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/NovaPulse-2025/TravelRecommendation.git
+cd TravelRecommendation
+```
+
+### Create a Virtual Environment
+
+```bash
+python3.11 -m venv venv
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Create a Web App
+
+- Log in to PythonAnywhere.
+- Create a new **Web App**.
+- Choose **Manual Configuration**.
+- Select **Python 3.11**.
+
+### Configure the WSGI File
+
+```python
+import sys
+
+path = "/home/<your_pythonanywhere_username>/TravelRecommendation"
+
+if path not in sys.path:
+    sys.path.insert(0, path)
+
+from app import app as application
+```
+
+### Configure the Virtual Environment
+
+```
+/home/<your_pythonanywhere_username>/TravelRecommendation/venv
+```
+
+### Reload the Web App
+
+Click **Reload** in the PythonAnywhere Web tab.
+
+### Access the Application
+
+```
+https://<your_pythonanywhere_username>.pythonanywhere.com
+```
 
 ## 🔌 API reference
 
