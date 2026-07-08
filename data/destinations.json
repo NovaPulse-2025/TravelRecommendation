@@ -1,0 +1,5092 @@
+[
+  {
+    "id": 1,
+    "name": "Goa",
+    "country": "India",
+    "state": "Goa",
+    "city": "Panaji",
+    "destination_type": "Beach",
+    "budget_inr": 18000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Sunbathing",
+      "Jet Skiing",
+      "Snorkeling",
+      "Seafood Tasting",
+      "Sunset Cruise",
+      "Island Hopping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.3,
+    "description": "Goa, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Goa sunset point",
+      "Goa main beach promenade",
+      "Goa old fishing harbour",
+      "Goa lighthouse viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/1-goa/640/480"
+  },
+  {
+    "id": 2,
+    "name": "Havelock Island",
+    "country": "India",
+    "state": "Andaman & Nicobar",
+    "city": "Havelock",
+    "destination_type": "Beach",
+    "budget_inr": 32000,
+    "budget_tier": "Premium",
+    "best_season": "Oct-May",
+    "activities": [
+      "Sunbathing",
+      "Snorkeling",
+      "Parasailing",
+      "Seafood Tasting",
+      "Jet Skiing",
+      "Island Hopping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Havelock Island, Andaman & Nicobar, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Havelock Island sunset point",
+      "Havelock Island coral reef",
+      "Havelock Island main beach promenade",
+      "Havelock Island lighthouse viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/2-havelock/640/480"
+  },
+  {
+    "id": 3,
+    "name": "Gokarna",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Gokarna",
+    "destination_type": "Beach",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Jet Skiing",
+      "Sunbathing",
+      "Seafood Tasting",
+      "Snorkeling",
+      "Beach Volleyball",
+      "Scuba Diving"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Gokarna, Karnataka, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Gokarna lighthouse viewpoint",
+      "Gokarna old fishing harbour",
+      "Gokarna main beach promenade",
+      "Gokarna coral reef"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure day: swimming, beach games, and shopping for souvenirs before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/3-gokarna/640/480"
+  },
+  {
+    "id": 4,
+    "name": "Varkala",
+    "country": "India",
+    "state": "Kerala",
+    "city": "Varkala",
+    "destination_type": "Beach",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Snorkeling",
+      "Sunset Cruise",
+      "Seafood Tasting",
+      "Scuba Diving",
+      "Jet Skiing",
+      "Parasailing"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.4,
+    "description": "Varkala, Kerala, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Varkala coral reef",
+      "Varkala main beach promenade",
+      "Varkala lighthouse viewpoint",
+      "Varkala sunset point"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/4-varkala/640/480"
+  },
+  {
+    "id": 5,
+    "name": "Diu",
+    "country": "India",
+    "state": "Diu",
+    "city": "Diu",
+    "destination_type": "Beach",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Sunset Cruise",
+      "Beach Volleyball",
+      "Island Hopping",
+      "Sunbathing",
+      "Seafood Tasting",
+      "Snorkeling"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Coastal",
+    "duration_days": 3,
+    "rating": 4.4,
+    "description": "Diu, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Diu main beach promenade",
+      "Diu lighthouse viewpoint",
+      "Diu sunset point",
+      "Diu coral reef"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/5-diu/640/480"
+  },
+  {
+    "id": 6,
+    "name": "Puri",
+    "country": "India",
+    "state": "Odisha",
+    "city": "Puri",
+    "destination_type": "Beach",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Parasailing",
+      "Sunset Cruise",
+      "Snorkeling",
+      "Scuba Diving",
+      "Island Hopping",
+      "Seafood Tasting"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Coastal",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Puri, Odisha, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Puri main beach promenade",
+      "Puri lighthouse viewpoint",
+      "Puri old fishing harbour",
+      "Puri sunset point"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/6-puri/640/480"
+  },
+  {
+    "id": 7,
+    "name": "Mahabalipuram",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Mahabalipuram",
+    "destination_type": "Beach",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Parasailing",
+      "Seafood Tasting",
+      "Scuba Diving",
+      "Sunset Cruise",
+      "Jet Skiing",
+      "Snorkeling"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.3,
+    "description": "Mahabalipuram, Tamil Nadu, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Mahabalipuram main beach promenade",
+      "Mahabalipuram lighthouse viewpoint",
+      "Mahabalipuram sunset point",
+      "Mahabalipuram coral reef"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/7-mahabalipuram/640/480"
+  },
+  {
+    "id": 8,
+    "name": "Andaman Radhanagar Beach",
+    "country": "India",
+    "state": "Andaman & Nicobar",
+    "city": "Port Blair",
+    "destination_type": "Beach",
+    "budget_inr": 35000,
+    "budget_tier": "Premium",
+    "best_season": "Nov-Apr",
+    "activities": [
+      "Jet Skiing",
+      "Snorkeling",
+      "Parasailing",
+      "Island Hopping",
+      "Scuba Diving",
+      "Seafood Tasting"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Andaman Radhanagar Beach, Andaman & Nicobar, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Andaman Radhanagar Beach coral reef",
+      "Andaman Radhanagar Beach sunset point",
+      "Andaman Radhanagar Beach main beach promenade",
+      "Andaman Radhanagar Beach lighthouse viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure day: swimming, beach games, and shopping for souvenirs before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/8-andaman/640/480"
+  },
+  {
+    "id": 9,
+    "name": "Lakshadweep",
+    "country": "India",
+    "state": "Lakshadweep",
+    "city": "Kavaratti",
+    "destination_type": "Beach",
+    "budget_inr": 45000,
+    "budget_tier": "Premium",
+    "best_season": "Oct-May",
+    "activities": [
+      "Beach Volleyball",
+      "Jet Skiing",
+      "Sunset Cruise",
+      "Parasailing",
+      "Island Hopping",
+      "Seafood Tasting"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Lakshadweep, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Lakshadweep lighthouse viewpoint",
+      "Lakshadweep coral reef",
+      "Lakshadweep main beach promenade",
+      "Lakshadweep old fishing harbour"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/9-lakshadweep/640/480"
+  },
+  {
+    "id": 10,
+    "name": "Rameswaram",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Rameswaram",
+    "destination_type": "Beach",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Scuba Diving",
+      "Island Hopping",
+      "Seafood Tasting",
+      "Sunset Cruise",
+      "Beach Volleyball",
+      "Sunbathing"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Coastal",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Rameswaram, Tamil Nadu, India — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Rameswaram sunset point",
+      "Rameswaram coral reef",
+      "Rameswaram old fishing harbour",
+      "Rameswaram lighthouse viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/10-rameswaram/640/480"
+  },
+  {
+    "id": 11,
+    "name": "Bali",
+    "country": "Indonesia",
+    "state": "Bali",
+    "city": "Denpasar",
+    "destination_type": "Beach",
+    "budget_inr": 60000,
+    "budget_tier": "Premium",
+    "best_season": "Apr-Oct",
+    "activities": [
+      "Snorkeling",
+      "Jet Skiing",
+      "Seafood Tasting",
+      "Sunset Cruise",
+      "Scuba Diving",
+      "Sunbathing"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.2,
+    "description": "Bali, Indonesia — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Bali lighthouse viewpoint",
+      "Bali coral reef",
+      "Bali main beach promenade",
+      "Bali sunset point"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure day: swimming, beach games, and shopping for souvenirs before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/11-bali/640/480"
+  },
+  {
+    "id": 12,
+    "name": "Maldives",
+    "country": "Maldives",
+    "state": "Kaafu Atoll",
+    "city": "Male",
+    "destination_type": "Beach",
+    "budget_inr": 120000,
+    "budget_tier": "Luxury",
+    "best_season": "Nov-Apr",
+    "activities": [
+      "Scuba Diving",
+      "Snorkeling",
+      "Seafood Tasting",
+      "Sunset Cruise",
+      "Island Hopping",
+      "Parasailing"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.0,
+    "description": "Maldives, Kaafu Atoll, Maldives — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Maldives lighthouse viewpoint",
+      "Maldives main beach promenade",
+      "Maldives old fishing harbour",
+      "Maldives sunset point"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure day: swimming, beach games, and shopping for souvenirs before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/12-maldives/640/480"
+  },
+  {
+    "id": 13,
+    "name": "Phuket",
+    "country": "Thailand",
+    "state": "Phuket",
+    "city": "Phuket City",
+    "destination_type": "Beach",
+    "budget_inr": 55000,
+    "budget_tier": "Premium",
+    "best_season": "Nov-Mar",
+    "activities": [
+      "Sunbathing",
+      "Snorkeling",
+      "Scuba Diving",
+      "Seafood Tasting",
+      "Parasailing",
+      "Island Hopping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Phuket, Thailand — A sun-soaked coastal escape with golden shores, swaying palms and a laid-back rhythm of life.",
+    "attractions": [
+      "Phuket sunset point",
+      "Phuket main beach promenade",
+      "Phuket coral reef",
+      "Phuket lighthouse viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, settle into your stay, and enjoy a relaxed evening on the beach."
+      },
+      {
+        "day": 2,
+        "plan": "Water sports session in the morning; explore local seafood shacks by the sea in the evening."
+      },
+      {
+        "day": 3,
+        "plan": "Island-hopping or boat cruise, followed by a sunset viewpoint visit."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure day: swimming, beach games, and shopping for souvenirs before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/13-phuket/640/480"
+  },
+  {
+    "id": 14,
+    "name": "Manali",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Manali",
+    "destination_type": "Hill Station",
+    "budget_inr": 16000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Mountain Biking",
+      "Camping",
+      "Nature Walks",
+      "Tea Garden Tours",
+      "Paragliding",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Alpine",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Manali, Himachal Pradesh, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Manali sunrise viewpoint",
+      "Manali botanical garden",
+      "Manali central mall road",
+      "Manali waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/14-manali/640/480"
+  },
+  {
+    "id": 15,
+    "name": "Shimla",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Shimla",
+    "destination_type": "Hill Station",
+    "budget_inr": 14000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Cable Car Rides",
+      "Photography",
+      "Tea Garden Tours",
+      "Bonfire Nights",
+      "Camping",
+      "Paragliding"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.5,
+    "description": "Shimla, Himachal Pradesh, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Shimla botanical garden",
+      "Shimla central mall road",
+      "Shimla sunrise viewpoint",
+      "Shimla waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/15-shimla/640/480"
+  },
+  {
+    "id": 16,
+    "name": "Ooty",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Ooty",
+    "destination_type": "Hill Station",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-May",
+    "activities": [
+      "Tea Garden Tours",
+      "Trekking",
+      "Cable Car Rides",
+      "Photography",
+      "Nature Walks",
+      "Mountain Biking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 3.9,
+    "description": "Ooty, Tamil Nadu, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Ooty central mall road",
+      "Ooty ropeway/cable car",
+      "Ooty sunrise viewpoint",
+      "Ooty waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/16-ooty/640/480"
+  },
+  {
+    "id": 17,
+    "name": "Munnar",
+    "country": "India",
+    "state": "Kerala",
+    "city": "Munnar",
+    "destination_type": "Hill Station",
+    "budget_inr": 13000,
+    "budget_tier": "Mid-range",
+    "best_season": "Sep-May",
+    "activities": [
+      "Nature Walks",
+      "Paragliding",
+      "Camping",
+      "Tea Garden Tours",
+      "Bonfire Nights",
+      "Mountain Biking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Munnar, Kerala, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Munnar sunrise viewpoint",
+      "Munnar botanical garden",
+      "Munnar central mall road",
+      "Munnar ropeway/cable car"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/17-munnar/640/480"
+  },
+  {
+    "id": 18,
+    "name": "Coorg",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Madikeri",
+    "destination_type": "Hill Station",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Paragliding",
+      "Nature Walks",
+      "Trekking",
+      "Tea Garden Tours",
+      "Mountain Biking",
+      "Camping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Coorg, Karnataka, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Coorg botanical garden",
+      "Coorg central mall road",
+      "Coorg waterfall",
+      "Coorg sunrise viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/18-coorg/640/480"
+  },
+  {
+    "id": 19,
+    "name": "Darjeeling",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Darjeeling",
+    "destination_type": "Hill Station",
+    "budget_inr": 14000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-May",
+    "activities": [
+      "Photography",
+      "Tea Garden Tours",
+      "Mountain Biking",
+      "Trekking",
+      "Nature Walks",
+      "Cable Car Rides"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Darjeeling, West Bengal, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Darjeeling botanical garden",
+      "Darjeeling ropeway/cable car",
+      "Darjeeling sunrise viewpoint",
+      "Darjeeling central mall road"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/19-darjeeling/640/480"
+  },
+  {
+    "id": 20,
+    "name": "Gangtok",
+    "country": "India",
+    "state": "Sikkim",
+    "city": "Gangtok",
+    "destination_type": "Hill Station",
+    "budget_inr": 18000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Bonfire Nights",
+      "Paragliding",
+      "Photography",
+      "Trekking",
+      "Mountain Biking",
+      "Tea Garden Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.0,
+    "description": "Gangtok, Sikkim, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Gangtok sunrise viewpoint",
+      "Gangtok central mall road",
+      "Gangtok botanical garden",
+      "Gangtok waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/20-gangtok/640/480"
+  },
+  {
+    "id": 21,
+    "name": "Mussoorie",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Mussoorie",
+    "destination_type": "Hill Station",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Photography",
+      "Bonfire Nights",
+      "Paragliding",
+      "Nature Walks",
+      "Mountain Biking",
+      "Trekking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Mussoorie, Uttarakhand, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Mussoorie central mall road",
+      "Mussoorie botanical garden",
+      "Mussoorie ropeway/cable car",
+      "Mussoorie waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/21-mussoorie/640/480"
+  },
+  {
+    "id": 22,
+    "name": "Nainital",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Nainital",
+    "destination_type": "Hill Station",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Photography",
+      "Bonfire Nights",
+      "Nature Walks",
+      "Mountain Biking",
+      "Camping",
+      "Tea Garden Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.5,
+    "description": "Nainital, Uttarakhand, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Nainital sunrise viewpoint",
+      "Nainital central mall road",
+      "Nainital waterfall",
+      "Nainital ropeway/cable car"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/22-nainital/640/480"
+  },
+  {
+    "id": 23,
+    "name": "Mahabaleshwar",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Mahabaleshwar",
+    "destination_type": "Hill Station",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-May",
+    "activities": [
+      "Trekking",
+      "Bonfire Nights",
+      "Cable Car Rides",
+      "Photography",
+      "Nature Walks",
+      "Mountain Biking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.5,
+    "description": "Mahabaleshwar, Maharashtra, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Mahabaleshwar central mall road",
+      "Mahabaleshwar ropeway/cable car",
+      "Mahabaleshwar sunrise viewpoint",
+      "Mahabaleshwar waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/23-mahabaleshwar/640/480"
+  },
+  {
+    "id": 24,
+    "name": "Lonavala",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Lonavala",
+    "destination_type": "Hill Station",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Jun-Sep",
+    "activities": [
+      "Photography",
+      "Nature Walks",
+      "Cable Car Rides",
+      "Bonfire Nights",
+      "Mountain Biking",
+      "Trekking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 1,
+    "rating": 4.3,
+    "description": "Lonavala, Maharashtra, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Lonavala botanical garden",
+      "Lonavala waterfall",
+      "Lonavala ropeway/cable car",
+      "Lonavala central mall road"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/24-lonavala/640/480"
+  },
+  {
+    "id": 25,
+    "name": "Kodaikanal",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Kodaikanal",
+    "destination_type": "Hill Station",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Sep-May",
+    "activities": [
+      "Tea Garden Tours",
+      "Paragliding",
+      "Camping",
+      "Bonfire Nights",
+      "Nature Walks",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.2,
+    "description": "Kodaikanal, Tamil Nadu, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Kodaikanal central mall road",
+      "Kodaikanal sunrise viewpoint",
+      "Kodaikanal ropeway/cable car",
+      "Kodaikanal botanical garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/25-kodaikanal/640/480"
+  },
+  {
+    "id": 26,
+    "name": "Chikmagalur",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Chikmagalur",
+    "destination_type": "Hill Station",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-May",
+    "activities": [
+      "Mountain Biking",
+      "Paragliding",
+      "Cable Car Rides",
+      "Camping",
+      "Nature Walks",
+      "Tea Garden Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Chikmagalur, Karnataka, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Chikmagalur ropeway/cable car",
+      "Chikmagalur waterfall",
+      "Chikmagalur sunrise viewpoint",
+      "Chikmagalur central mall road"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/26-chikmagalur/640/480"
+  },
+  {
+    "id": 27,
+    "name": "Kausani",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Kausani",
+    "destination_type": "Hill Station",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Mountain Biking",
+      "Cable Car Rides",
+      "Bonfire Nights",
+      "Tea Garden Tours",
+      "Photography",
+      "Trekking"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Kausani, Uttarakhand, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Kausani sunrise viewpoint",
+      "Kausani waterfall",
+      "Kausani botanical garden",
+      "Kausani central mall road"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/27-kausani/640/480"
+  },
+  {
+    "id": 28,
+    "name": "Dalhousie",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Dalhousie",
+    "destination_type": "Hill Station",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Cable Car Rides",
+      "Nature Walks",
+      "Trekking",
+      "Tea Garden Tours",
+      "Mountain Biking",
+      "Bonfire Nights"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Dalhousie, Himachal Pradesh, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Dalhousie sunrise viewpoint",
+      "Dalhousie ropeway/cable car",
+      "Dalhousie waterfall",
+      "Dalhousie botanical garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/28-dalhousie/640/480"
+  },
+  {
+    "id": 29,
+    "name": "McLeod Ganj",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Dharamshala",
+    "destination_type": "Hill Station",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Cable Car Rides",
+      "Bonfire Nights",
+      "Camping",
+      "Trekking",
+      "Tea Garden Tours",
+      "Paragliding"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "McLeod Ganj, Himachal Pradesh, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "McLeod Ganj central mall road",
+      "McLeod Ganj sunrise viewpoint",
+      "McLeod Ganj ropeway/cable car",
+      "McLeod Ganj botanical garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/29-mcleod/640/480"
+  },
+  {
+    "id": 30,
+    "name": "Shillong",
+    "country": "India",
+    "state": "Meghalaya",
+    "city": "Shillong",
+    "destination_type": "Hill Station",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Sep-May",
+    "activities": [
+      "Cable Car Rides",
+      "Camping",
+      "Tea Garden Tours",
+      "Paragliding",
+      "Mountain Biking",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Shillong, Meghalaya, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Shillong central mall road",
+      "Shillong sunrise viewpoint",
+      "Shillong waterfall",
+      "Shillong botanical garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/30-shillong/640/480"
+  },
+  {
+    "id": 31,
+    "name": "Yumthang / Pelling",
+    "country": "India",
+    "state": "Sikkim",
+    "city": "Pelling",
+    "destination_type": "Hill Station",
+    "budget_inr": 16000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-May",
+    "activities": [
+      "Trekking",
+      "Tea Garden Tours",
+      "Cable Car Rides",
+      "Photography",
+      "Nature Walks",
+      "Paragliding"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Yumthang / Pelling, Sikkim, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Yumthang / Pelling waterfall",
+      "Yumthang / Pelling sunrise viewpoint",
+      "Yumthang / Pelling central mall road",
+      "Yumthang / Pelling ropeway/cable car"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/31-yumthang/640/480"
+  },
+  {
+    "id": 32,
+    "name": "Ranikhet",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Ranikhet",
+    "destination_type": "Hill Station",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Paragliding",
+      "Nature Walks",
+      "Camping",
+      "Cable Car Rides",
+      "Mountain Biking",
+      "Bonfire Nights"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Ranikhet, Uttarakhand, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Ranikhet ropeway/cable car",
+      "Ranikhet sunrise viewpoint",
+      "Ranikhet central mall road",
+      "Ranikhet botanical garden"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/32-ranikhet/640/480"
+  },
+  {
+    "id": 33,
+    "name": "Matheran",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Matheran",
+    "destination_type": "Hill Station",
+    "budget_inr": 6000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-May",
+    "activities": [
+      "Camping",
+      "Tea Garden Tours",
+      "Photography",
+      "Paragliding",
+      "Nature Walks",
+      "Mountain Biking"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 1,
+    "rating": 4.0,
+    "description": "Matheran, Maharashtra, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Matheran central mall road",
+      "Matheran botanical garden",
+      "Matheran sunrise viewpoint",
+      "Matheran ropeway/cable car"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/33-matheran/640/480"
+  },
+  {
+    "id": 34,
+    "name": "Panchgani",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Panchgani",
+    "destination_type": "Hill Station",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-May",
+    "activities": [
+      "Paragliding",
+      "Bonfire Nights",
+      "Camping",
+      "Photography",
+      "Nature Walks",
+      "Cable Car Rides"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 3.9,
+    "description": "Panchgani, Maharashtra, India — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Panchgani ropeway/cable car",
+      "Panchgani botanical garden",
+      "Panchgani sunrise viewpoint",
+      "Panchgani waterfall"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/34-panchgani/640/480"
+  },
+  {
+    "id": 35,
+    "name": "Interlaken",
+    "country": "Switzerland",
+    "state": "Bern",
+    "city": "Interlaken",
+    "destination_type": "Hill Station",
+    "budget_inr": 150000,
+    "budget_tier": "Luxury",
+    "best_season": "Jun-Sep",
+    "activities": [
+      "Cable Car Rides",
+      "Tea Garden Tours",
+      "Bonfire Nights",
+      "Mountain Biking",
+      "Paragliding",
+      "Camping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.5,
+    "description": "Interlaken, Bern, Switzerland — A cool, misty retreat in the mountains, perfect for slowing down amid pine forests and valley views.",
+    "attractions": [
+      "Interlaken central mall road",
+      "Interlaken waterfall",
+      "Interlaken sunrise viewpoint",
+      "Interlaken ropeway/cable car"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and acclimatise; short evening walk through the town centre."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day trek or nature trail with a packed lunch at a scenic viewpoint."
+      },
+      {
+        "day": 3,
+        "plan": "Visit tea gardens / local attractions and try a cable car or ropeway ride."
+      },
+      {
+        "day": 4,
+        "plan": "Morning photography at sunrise point, leisurely shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/35-interlaken/640/480"
+  },
+  {
+    "id": 36,
+    "name": "Rishikesh",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Rishikesh",
+    "destination_type": "Adventure",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Sep-Jun",
+    "activities": [
+      "Rock Climbing",
+      "Off-roading",
+      "Bungee Jumping",
+      "Camping",
+      "Paragliding",
+      "Zip-lining"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.3,
+    "description": "Rishikesh, Uttarakhand, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Rishikesh valley trekking trail",
+      "Rishikesh river rapids stretch",
+      "Rishikesh base camp",
+      "Rishikesh zip-line circuit"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/36-rishikesh/640/480"
+  },
+  {
+    "id": 37,
+    "name": "Leh-Ladakh",
+    "country": "India",
+    "state": "Ladakh",
+    "city": "Leh",
+    "destination_type": "Adventure",
+    "budget_inr": 35000,
+    "budget_tier": "Premium",
+    "best_season": "May-Sep",
+    "activities": [
+      "River Rafting",
+      "Off-roading",
+      "Rappelling",
+      "Trekking",
+      "Camping",
+      "Rock Climbing"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 5,
+    "weather": "Cold Desert",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Leh-Ladakh, Ladakh, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Leh-Ladakh river rapids stretch",
+      "Leh-Ladakh rock-climbing cliffs",
+      "Leh-Ladakh zip-line circuit",
+      "Leh-Ladakh base camp"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      },
+      {
+        "day": 4,
+        "plan": "Optional add-on activity in the morning, then departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/37-leh-ladakh/640/480"
+  },
+  {
+    "id": 38,
+    "name": "Spiti Valley",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Kaza",
+    "destination_type": "Adventure",
+    "budget_inr": 28000,
+    "budget_tier": "Premium",
+    "best_season": "May-Sep",
+    "activities": [
+      "Rock Climbing",
+      "Trekking",
+      "Paragliding",
+      "Bungee Jumping",
+      "Zip-lining",
+      "Camping"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 5,
+    "weather": "Cold Desert",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Spiti Valley, Himachal Pradesh, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Spiti Valley rock-climbing cliffs",
+      "Spiti Valley base camp",
+      "Spiti Valley river rapids stretch",
+      "Spiti Valley zip-line circuit"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      },
+      {
+        "day": 4,
+        "plan": "Optional add-on activity in the morning, then departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/38-spiti/640/480"
+  },
+  {
+    "id": 39,
+    "name": "Auli",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Auli",
+    "destination_type": "Adventure",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Dec-Mar",
+    "activities": [
+      "Off-roading",
+      "Bungee Jumping",
+      "Trekking",
+      "Rappelling",
+      "Paragliding",
+      "Zip-lining"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Auli, Uttarakhand, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Auli river rapids stretch",
+      "Auli rock-climbing cliffs",
+      "Auli base camp",
+      "Auli valley trekking trail"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      },
+      {
+        "day": 4,
+        "plan": "Optional add-on activity in the morning, then departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/39-auli/640/480"
+  },
+  {
+    "id": 40,
+    "name": "Bir Billing",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Bir",
+    "destination_type": "Adventure",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Camping",
+      "Paragliding",
+      "Zip-lining",
+      "Off-roading",
+      "Rock Climbing",
+      "Rappelling"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.5,
+    "description": "Bir Billing, Himachal Pradesh, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Bir Billing base camp",
+      "Bir Billing river rapids stretch",
+      "Bir Billing valley trekking trail",
+      "Bir Billing rock-climbing cliffs"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/40-bir/640/480"
+  },
+  {
+    "id": 41,
+    "name": "Kasol",
+    "country": "India",
+    "state": "Himachal Pradesh",
+    "city": "Kasol",
+    "destination_type": "Adventure",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Mar-Jun",
+    "activities": [
+      "Zip-lining",
+      "Trekking",
+      "Rock Climbing",
+      "Off-roading",
+      "Camping",
+      "River Rafting"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Temperate",
+    "duration_days": 3,
+    "rating": 4.0,
+    "description": "Kasol, Himachal Pradesh, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Kasol zip-line circuit",
+      "Kasol river rapids stretch",
+      "Kasol base camp",
+      "Kasol rock-climbing cliffs"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/41-kasol/640/480"
+  },
+  {
+    "id": 42,
+    "name": "Chopta",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Chopta",
+    "destination_type": "Adventure",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Apr-Jun",
+    "activities": [
+      "Zip-lining",
+      "Off-roading",
+      "Rappelling",
+      "Paragliding",
+      "Rock Climbing",
+      "Trekking"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.4,
+    "description": "Chopta, Uttarakhand, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Chopta river rapids stretch",
+      "Chopta valley trekking trail",
+      "Chopta base camp",
+      "Chopta zip-line circuit"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      },
+      {
+        "day": 4,
+        "plan": "Optional add-on activity in the morning, then departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/42-chopta/640/480"
+  },
+  {
+    "id": 43,
+    "name": "Valley of Flowers",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Chamoli",
+    "destination_type": "Adventure",
+    "budget_inr": 14000,
+    "budget_tier": "Mid-range",
+    "best_season": "Jul-Sep",
+    "activities": [
+      "Rappelling",
+      "Paragliding",
+      "River Rafting",
+      "Trekking",
+      "Rock Climbing",
+      "Off-roading"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Alpine",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Valley of Flowers, Uttarakhand, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Valley of Flowers zip-line circuit",
+      "Valley of Flowers rock-climbing cliffs",
+      "Valley of Flowers base camp",
+      "Valley of Flowers valley trekking trail"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      },
+      {
+        "day": 3,
+        "plan": "Second adventure activity plus a scenic recovery hike."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/43-valley/640/480"
+  },
+  {
+    "id": 44,
+    "name": "Coorg River Rafting",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Kushalnagar",
+    "destination_type": "Adventure",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Jul-Sep",
+    "activities": [
+      "Bungee Jumping",
+      "Paragliding",
+      "Zip-lining",
+      "Rappelling",
+      "Rock Climbing",
+      "Camping"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Coorg River Rafting, Karnataka, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Coorg River Rafting valley trekking trail",
+      "Coorg River Rafting zip-line circuit",
+      "Coorg River Rafting rock-climbing cliffs",
+      "Coorg River Rafting river rapids stretch"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/44-coorg/640/480"
+  },
+  {
+    "id": 45,
+    "name": "Rishikesh Rafting Trail",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Shivpuri",
+    "destination_type": "Adventure",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Sep-Jun",
+    "activities": [
+      "Paragliding",
+      "Rock Climbing",
+      "Camping",
+      "Bungee Jumping",
+      "Rappelling",
+      "Off-roading"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 3,
+    "weather": "Temperate",
+    "duration_days": 2,
+    "rating": 4.2,
+    "description": "Rishikesh Rafting Trail, Uttarakhand, India — An adrenaline-charged playground for thrill seekers, packed with rugged terrain and high-octane activities.",
+    "attractions": [
+      "Rishikesh Rafting Trail valley trekking trail",
+      "Rishikesh Rafting Trail river rapids stretch",
+      "Rishikesh Rafting Trail zip-line circuit",
+      "Rishikesh Rafting Trail rock-climbing cliffs"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, safety briefing, and a light warm-up activity in the afternoon."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day core adventure activity (rafting/climbing/trekking) with certified guides."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/45-rishikesh/640/480"
+  },
+  {
+    "id": 46,
+    "name": "Agra",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Agra",
+    "destination_type": "Historical",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Fort Exploration",
+      "Cultural Shows",
+      "Monument Tours",
+      "Archaeology Tours",
+      "Heritage Walks",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 1,
+    "rating": 4.2,
+    "description": "Agra, Uttar Pradesh, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Agra royal palace",
+      "Agra old city bazaar",
+      "Agra ancient temple complex",
+      "Agra main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/46-agra/640/480"
+  },
+  {
+    "id": 47,
+    "name": "Jaipur",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Jaipur",
+    "destination_type": "Historical",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Fort Exploration",
+      "Local Cuisine Tasting",
+      "Photography",
+      "Heritage Walks",
+      "Archaeology Tours",
+      "Monument Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 2,
+    "rating": 3.9,
+    "description": "Jaipur, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Jaipur archaeological museum",
+      "Jaipur royal palace",
+      "Jaipur ancient temple complex",
+      "Jaipur old city bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/47-jaipur/640/480"
+  },
+  {
+    "id": 48,
+    "name": "Udaipur",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Udaipur",
+    "destination_type": "Historical",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Local Cuisine Tasting",
+      "Archaeology Tours",
+      "Monument Tours",
+      "Museum Visits",
+      "Fort Exploration",
+      "Cultural Shows"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 4,
+    "rating": 3.9,
+    "description": "Udaipur, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Udaipur archaeological museum",
+      "Udaipur old city bazaar",
+      "Udaipur royal palace",
+      "Udaipur main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      },
+      {
+        "day": 4,
+        "plan": "Local market and handicraft shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/48-udaipur/640/480"
+  },
+  {
+    "id": 49,
+    "name": "Jodhpur",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Jodhpur",
+    "destination_type": "Historical",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Museum Visits",
+      "Photography",
+      "Fort Exploration",
+      "Heritage Walks",
+      "Local Cuisine Tasting",
+      "Archaeology Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Arid",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Jodhpur, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Jodhpur main fort",
+      "Jodhpur royal palace",
+      "Jodhpur archaeological museum",
+      "Jodhpur ancient temple complex"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/49-jodhpur/640/480"
+  },
+  {
+    "id": 50,
+    "name": "Jaisalmer",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Jaisalmer",
+    "destination_type": "Historical",
+    "budget_inr": 14000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Archaeology Tours",
+      "Monument Tours",
+      "Heritage Walks",
+      "Museum Visits",
+      "Local Cuisine Tasting",
+      "Fort Exploration"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Arid",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Jaisalmer, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Jaisalmer archaeological museum",
+      "Jaisalmer royal palace",
+      "Jaisalmer ancient temple complex",
+      "Jaisalmer old city bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/50-jaisalmer/640/480"
+  },
+  {
+    "id": 51,
+    "name": "Hampi",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Hampi",
+    "destination_type": "Historical",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Photography",
+      "Fort Exploration",
+      "Heritage Walks",
+      "Local Cuisine Tasting",
+      "Cultural Shows",
+      "Museum Visits"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Semi-Arid",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Hampi, Karnataka, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Hampi archaeological museum",
+      "Hampi ancient temple complex",
+      "Hampi royal palace",
+      "Hampi main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/51-hampi/640/480"
+  },
+  {
+    "id": 52,
+    "name": "Khajuraho",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Khajuraho",
+    "destination_type": "Historical",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Heritage Walks",
+      "Monument Tours",
+      "Fort Exploration",
+      "Archaeology Tours",
+      "Cultural Shows",
+      "Photography"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": false,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 1,
+    "rating": 4.0,
+    "description": "Khajuraho, Madhya Pradesh, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Khajuraho main fort",
+      "Khajuraho ancient temple complex",
+      "Khajuraho old city bazaar",
+      "Khajuraho archaeological museum"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/52-khajuraho/640/480"
+  },
+  {
+    "id": 53,
+    "name": "Hyderabad Heritage",
+    "country": "India",
+    "state": "Telangana",
+    "city": "Hyderabad",
+    "destination_type": "Historical",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Museum Visits",
+      "Photography",
+      "Fort Exploration",
+      "Heritage Walks",
+      "Monument Tours",
+      "Local Cuisine Tasting"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.0,
+    "description": "Hyderabad Heritage, Telangana, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Hyderabad Heritage main fort",
+      "Hyderabad Heritage archaeological museum",
+      "Hyderabad Heritage old city bazaar",
+      "Hyderabad Heritage ancient temple complex"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/53-hyderabad/640/480"
+  },
+  {
+    "id": 54,
+    "name": "Orchha",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Orchha",
+    "destination_type": "Historical",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Local Cuisine Tasting",
+      "Heritage Walks",
+      "Photography",
+      "Monument Tours",
+      "Fort Exploration",
+      "Museum Visits"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Orchha, Madhya Pradesh, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Orchha royal palace",
+      "Orchha main fort",
+      "Orchha archaeological museum",
+      "Orchha old city bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/54-orchha/640/480"
+  },
+  {
+    "id": 55,
+    "name": "Gwalior",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Gwalior",
+    "destination_type": "Historical",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Fort Exploration",
+      "Cultural Shows",
+      "Museum Visits",
+      "Heritage Walks",
+      "Archaeology Tours",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Gwalior, Madhya Pradesh, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Gwalior old city bazaar",
+      "Gwalior main fort",
+      "Gwalior ancient temple complex",
+      "Gwalior archaeological museum"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/55-gwalior/640/480"
+  },
+  {
+    "id": 56,
+    "name": "Ajanta & Ellora",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Aurangabad",
+    "destination_type": "Historical",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Museum Visits",
+      "Local Cuisine Tasting",
+      "Monument Tours",
+      "Photography",
+      "Archaeology Tours",
+      "Fort Exploration"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 3,
+    "rating": 4.4,
+    "description": "Ajanta & Ellora, Maharashtra, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Ajanta & Ellora royal palace",
+      "Ajanta & Ellora old city bazaar",
+      "Ajanta & Ellora ancient temple complex",
+      "Ajanta & Ellora archaeological museum"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/56-ajanta/640/480"
+  },
+  {
+    "id": 57,
+    "name": "Konark",
+    "country": "India",
+    "state": "Odisha",
+    "city": "Konark",
+    "destination_type": "Historical",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Cultural Shows",
+      "Fort Exploration",
+      "Monument Tours",
+      "Heritage Walks",
+      "Museum Visits",
+      "Archaeology Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Coastal",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Konark, Odisha, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Konark old city bazaar",
+      "Konark royal palace",
+      "Konark ancient temple complex",
+      "Konark main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/57-konark/640/480"
+  },
+  {
+    "id": 58,
+    "name": "Amritsar",
+    "country": "India",
+    "state": "Punjab",
+    "city": "Amritsar",
+    "destination_type": "Historical",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Cultural Shows",
+      "Monument Tours",
+      "Local Cuisine Tasting",
+      "Fort Exploration",
+      "Museum Visits",
+      "Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Continental",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Amritsar, Punjab, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Amritsar royal palace",
+      "Amritsar archaeological museum",
+      "Amritsar old city bazaar",
+      "Amritsar main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/58-amritsar/640/480"
+  },
+  {
+    "id": 59,
+    "name": "Mysuru Palace",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Mysuru",
+    "destination_type": "Historical",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Monument Tours",
+      "Archaeology Tours",
+      "Cultural Shows",
+      "Local Cuisine Tasting",
+      "Photography",
+      "Museum Visits"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 1,
+    "rating": 4.3,
+    "description": "Mysuru Palace, Karnataka, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Mysuru Palace old city bazaar",
+      "Mysuru Palace royal palace",
+      "Mysuru Palace ancient temple complex",
+      "Mysuru Palace main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/59-mysuru/640/480"
+  },
+  {
+    "id": 60,
+    "name": "Bikaner",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Bikaner",
+    "destination_type": "Historical",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Photography",
+      "Monument Tours",
+      "Local Cuisine Tasting",
+      "Fort Exploration",
+      "Museum Visits",
+      "Cultural Shows"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Arid",
+    "duration_days": 1,
+    "rating": 4.2,
+    "description": "Bikaner, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Bikaner old city bazaar",
+      "Bikaner archaeological museum",
+      "Bikaner ancient temple complex",
+      "Bikaner royal palace"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/60-bikaner/640/480"
+  },
+  {
+    "id": 61,
+    "name": "Bundi",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Bundi",
+    "destination_type": "Historical",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Archaeology Tours",
+      "Museum Visits",
+      "Fort Exploration",
+      "Cultural Shows",
+      "Monument Tours",
+      "Heritage Walks"
+    ],
+    "family_friendly": false,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": false,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 2,
+    "rating": 4.3,
+    "description": "Bundi, Rajasthan, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Bundi archaeological museum",
+      "Bundi main fort",
+      "Bundi royal palace",
+      "Bundi old city bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/61-bundi/640/480"
+  },
+  {
+    "id": 62,
+    "name": "Sanchi",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Sanchi",
+    "destination_type": "Historical",
+    "budget_inr": 6000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Local Cuisine Tasting",
+      "Cultural Shows",
+      "Archaeology Tours",
+      "Museum Visits",
+      "Photography",
+      "Heritage Walks"
+    ],
+    "family_friendly": false,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": false,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 1,
+    "rating": 4.4,
+    "description": "Sanchi, Madhya Pradesh, India — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Sanchi archaeological museum",
+      "Sanchi ancient temple complex",
+      "Sanchi old city bazaar",
+      "Sanchi main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/62-sanchi/640/480"
+  },
+  {
+    "id": 63,
+    "name": "Rome",
+    "country": "Italy",
+    "state": "Lazio",
+    "city": "Rome",
+    "destination_type": "Historical",
+    "budget_inr": 120000,
+    "budget_tier": "Luxury",
+    "best_season": "Apr-Jun",
+    "activities": [
+      "Heritage Walks",
+      "Cultural Shows",
+      "Photography",
+      "Monument Tours",
+      "Museum Visits",
+      "Archaeology Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Mediterranean",
+    "duration_days": 4,
+    "rating": 4.5,
+    "description": "Rome, Lazio, Italy — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Rome royal palace",
+      "Rome archaeological museum",
+      "Rome old city bazaar",
+      "Rome main fort"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      },
+      {
+        "day": 4,
+        "plan": "Local market and handicraft shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/63-rome/640/480"
+  },
+  {
+    "id": 64,
+    "name": "Angkor / Siem Reap",
+    "country": "Cambodia",
+    "state": "Siem Reap",
+    "city": "Siem Reap",
+    "destination_type": "Historical",
+    "budget_inr": 45000,
+    "budget_tier": "Premium",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Monument Tours",
+      "Fort Exploration",
+      "Heritage Walks",
+      "Photography",
+      "Museum Visits",
+      "Archaeology Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.2,
+    "description": "Angkor / Siem Reap, Siem Reap, Cambodia — A living museum of forts, monuments and stories, where every stone has centuries to tell.",
+    "attractions": [
+      "Angkor / Siem Reap archaeological museum",
+      "Angkor / Siem Reap ancient temple complex",
+      "Angkor / Siem Reap main fort",
+      "Angkor / Siem Reap old city bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and visit the main fort or monument complex at sunset."
+      },
+      {
+        "day": 2,
+        "plan": "Full guided heritage walk covering key historical sites and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Explore lesser-known ruins/temples and enjoy a cultural performance in the evening."
+      },
+      {
+        "day": 4,
+        "plan": "Local market and handicraft shopping before departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/64-angkor/640/480"
+  },
+  {
+    "id": 65,
+    "name": "Jim Corbett",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Ramnagar",
+    "destination_type": "Wildlife",
+    "budget_inr": 14000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Jun",
+    "activities": [
+      "Bird Watching",
+      "Camping",
+      "Jungle Safari",
+      "Nature Walks",
+      "Elephant Safari",
+      "Boat Safari"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Jim Corbett, Uttarakhand, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Jim Corbett core safari zone",
+      "Jim Corbett watchtower",
+      "Jim Corbett elephant camp",
+      "Jim Corbett nature interpretation centre"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      },
+      {
+        "day": 3,
+        "plan": "Second safari (different zone/route) and a naturalist-led talk in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/65-jim/640/480"
+  },
+  {
+    "id": 66,
+    "name": "Ranthambore",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Sawai Madhopur",
+    "destination_type": "Wildlife",
+    "budget_inr": 16000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Jun",
+    "activities": [
+      "Nature Walks",
+      "Jungle Safari",
+      "Elephant Safari",
+      "Star Gazing",
+      "Bird Watching",
+      "Nature Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Semi-Arid",
+    "duration_days": 2,
+    "rating": 4.2,
+    "description": "Ranthambore, Rajasthan, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Ranthambore nature interpretation centre",
+      "Ranthambore lake/backwater safari route",
+      "Ranthambore elephant camp",
+      "Ranthambore watchtower"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/66-ranthambore/640/480"
+  },
+  {
+    "id": 67,
+    "name": "Kaziranga",
+    "country": "India",
+    "state": "Assam",
+    "city": "Golaghat",
+    "destination_type": "Wildlife",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Apr",
+    "activities": [
+      "Jungle Safari",
+      "Elephant Safari",
+      "Boat Safari",
+      "Star Gazing",
+      "Bird Watching",
+      "Nature Photography"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Kaziranga, Assam, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Kaziranga core safari zone",
+      "Kaziranga watchtower",
+      "Kaziranga elephant camp",
+      "Kaziranga lake/backwater safari route"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      },
+      {
+        "day": 3,
+        "plan": "Second safari (different zone/route) and a naturalist-led talk in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/67-kaziranga/640/480"
+  },
+  {
+    "id": 68,
+    "name": "Bandhavgarh",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Umaria",
+    "destination_type": "Wildlife",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Jun",
+    "activities": [
+      "Nature Photography",
+      "Jungle Safari",
+      "Nature Walks",
+      "Boat Safari",
+      "Elephant Safari",
+      "Bird Watching"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Bandhavgarh, Madhya Pradesh, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Bandhavgarh lake/backwater safari route",
+      "Bandhavgarh elephant camp",
+      "Bandhavgarh nature interpretation centre",
+      "Bandhavgarh watchtower"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/68-bandhavgarh/640/480"
+  },
+  {
+    "id": 69,
+    "name": "Kanha",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Mandla",
+    "destination_type": "Wildlife",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Jun",
+    "activities": [
+      "Nature Walks",
+      "Nature Photography",
+      "Boat Safari",
+      "Elephant Safari",
+      "Bird Watching",
+      "Star Gazing"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Kanha, Madhya Pradesh, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Kanha watchtower",
+      "Kanha elephant camp",
+      "Kanha nature interpretation centre",
+      "Kanha core safari zone"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/69-kanha/640/480"
+  },
+  {
+    "id": 70,
+    "name": "Periyar",
+    "country": "India",
+    "state": "Kerala",
+    "city": "Thekkady",
+    "destination_type": "Wildlife",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Sep-May",
+    "activities": [
+      "Jungle Safari",
+      "Bird Watching",
+      "Nature Photography",
+      "Elephant Safari",
+      "Boat Safari",
+      "Camping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Periyar, Kerala, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Periyar lake/backwater safari route",
+      "Periyar nature interpretation centre",
+      "Periyar watchtower",
+      "Periyar elephant camp"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/70-periyar/640/480"
+  },
+  {
+    "id": 71,
+    "name": "Sundarbans",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Gosaba",
+    "destination_type": "Wildlife",
+    "budget_inr": 13000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Bird Watching",
+      "Elephant Safari",
+      "Jungle Safari",
+      "Nature Walks",
+      "Nature Photography",
+      "Camping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Sundarbans, West Bengal, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Sundarbans core safari zone",
+      "Sundarbans watchtower",
+      "Sundarbans lake/backwater safari route",
+      "Sundarbans elephant camp"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      },
+      {
+        "day": 3,
+        "plan": "Second safari (different zone/route) and a naturalist-led talk in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/71-sundarbans/640/480"
+  },
+  {
+    "id": 72,
+    "name": "Gir National Park",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Sasan Gir",
+    "destination_type": "Wildlife",
+    "budget_inr": 13000,
+    "budget_tier": "Mid-range",
+    "best_season": "Dec-Apr",
+    "activities": [
+      "Jungle Safari",
+      "Camping",
+      "Bird Watching",
+      "Nature Walks",
+      "Elephant Safari",
+      "Boat Safari"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Semi-Arid",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Gir National Park, Gujarat, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Gir National Park elephant camp",
+      "Gir National Park nature interpretation centre",
+      "Gir National Park lake/backwater safari route",
+      "Gir National Park watchtower"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      },
+      {
+        "day": 3,
+        "plan": "Second safari (different zone/route) and a naturalist-led talk in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/72-gir/640/480"
+  },
+  {
+    "id": 73,
+    "name": "Nagarhole",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Kodagu",
+    "destination_type": "Wildlife",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-May",
+    "activities": [
+      "Star Gazing",
+      "Nature Photography",
+      "Nature Walks",
+      "Camping",
+      "Elephant Safari",
+      "Boat Safari"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Nagarhole, Karnataka, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Nagarhole watchtower",
+      "Nagarhole lake/backwater safari route",
+      "Nagarhole elephant camp",
+      "Nagarhole nature interpretation centre"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/73-nagarhole/640/480"
+  },
+  {
+    "id": 74,
+    "name": "Pench National Park",
+    "country": "India",
+    "state": "Madhya Pradesh",
+    "city": "Seoni",
+    "destination_type": "Wildlife",
+    "budget_inr": 13000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Jun",
+    "activities": [
+      "Camping",
+      "Star Gazing",
+      "Elephant Safari",
+      "Jungle Safari",
+      "Nature Walks",
+      "Boat Safari"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": false,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Pench National Park, Madhya Pradesh, India — A wild, untamed sanctuary teeming with biodiversity, best explored at dawn from a safari jeep.",
+    "attractions": [
+      "Pench National Park lake/backwater safari route",
+      "Pench National Park core safari zone",
+      "Pench National Park watchtower",
+      "Pench National Park nature interpretation centre"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive, evening nature walk around the resort/lodge."
+      },
+      {
+        "day": 2,
+        "plan": "Early-morning jungle safari followed by an afternoon bird-watching session."
+      },
+      {
+        "day": 3,
+        "plan": "Second safari (different zone/route) and a naturalist-led talk in the evening."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/74-pench/640/480"
+  },
+  {
+    "id": 75,
+    "name": "Mumbai",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Mumbai",
+    "destination_type": "City",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Live Music",
+      "Museum Visits",
+      "Shopping",
+      "Nightlife",
+      "Street Food Tours",
+      "Local Markets"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Mumbai, Maharashtra, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Mumbai waterfront promenade",
+      "Mumbai central business district",
+      "Mumbai art & culture district",
+      "Mumbai iconic skyline viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/75-mumbai/640/480"
+  },
+  {
+    "id": 76,
+    "name": "Delhi",
+    "country": "India",
+    "state": "Delhi",
+    "city": "New Delhi",
+    "destination_type": "City",
+    "budget_inr": 13000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Street Food Tours",
+      "Live Music",
+      "Museum Visits",
+      "City Sightseeing",
+      "Shopping",
+      "Rooftop Dining"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 4,
+    "rating": 4.5,
+    "description": "Delhi, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Delhi art & culture district",
+      "Delhi iconic skyline viewpoint",
+      "Delhi old town market",
+      "Delhi central business district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/76-delhi/640/480"
+  },
+  {
+    "id": 77,
+    "name": "Bengaluru",
+    "country": "India",
+    "state": "Karnataka",
+    "city": "Bengaluru",
+    "destination_type": "City",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Shopping",
+      "Rooftop Dining",
+      "Museum Visits",
+      "Live Music",
+      "Nightlife",
+      "Local Markets"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Bengaluru, Karnataka, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Bengaluru central business district",
+      "Bengaluru iconic skyline viewpoint",
+      "Bengaluru waterfront promenade",
+      "Bengaluru old town market"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/77-bengaluru/640/480"
+  },
+  {
+    "id": 78,
+    "name": "Kolkata",
+    "country": "India",
+    "state": "West Bengal",
+    "city": "Kolkata",
+    "destination_type": "City",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "Local Markets",
+      "Live Music",
+      "Museum Visits",
+      "City Sightseeing",
+      "Nightlife",
+      "Rooftop Dining"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Kolkata, West Bengal, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Kolkata waterfront promenade",
+      "Kolkata iconic skyline viewpoint",
+      "Kolkata old town market",
+      "Kolkata central business district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/78-kolkata/640/480"
+  },
+  {
+    "id": 79,
+    "name": "Chennai",
+    "country": "India",
+    "state": "Tamil Nadu",
+    "city": "Chennai",
+    "destination_type": "City",
+    "budget_inr": 12000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Rooftop Dining",
+      "Local Markets",
+      "Museum Visits",
+      "Street Food Tours",
+      "Live Music",
+      "Shopping"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.1,
+    "description": "Chennai, Tamil Nadu, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Chennai old town market",
+      "Chennai waterfront promenade",
+      "Chennai central business district",
+      "Chennai iconic skyline viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/79-chennai/640/480"
+  },
+  {
+    "id": 80,
+    "name": "Pune",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Pune",
+    "destination_type": "City",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Feb",
+    "activities": [
+      "City Sightseeing",
+      "Street Food Tours",
+      "Rooftop Dining",
+      "Live Music",
+      "Museum Visits",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.4,
+    "description": "Pune, Maharashtra, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Pune iconic skyline viewpoint",
+      "Pune art & culture district",
+      "Pune old town market",
+      "Pune waterfront promenade"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/80-pune/640/480"
+  },
+  {
+    "id": 81,
+    "name": "Ahmedabad",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Ahmedabad",
+    "destination_type": "City",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Local Markets",
+      "Shopping",
+      "Street Food Tours",
+      "Museum Visits",
+      "Rooftop Dining",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 2,
+    "rating": 4.5,
+    "description": "Ahmedabad, Gujarat, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Ahmedabad iconic skyline viewpoint",
+      "Ahmedabad waterfront promenade",
+      "Ahmedabad central business district",
+      "Ahmedabad old town market"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/81-ahmedabad/640/480"
+  },
+  {
+    "id": 82,
+    "name": "Lucknow",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Lucknow",
+    "destination_type": "City",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Nightlife",
+      "Local Markets",
+      "Museum Visits",
+      "Shopping",
+      "City Sightseeing",
+      "Rooftop Dining"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.3,
+    "description": "Lucknow, Uttar Pradesh, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Lucknow waterfront promenade",
+      "Lucknow iconic skyline viewpoint",
+      "Lucknow central business district",
+      "Lucknow art & culture district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/82-lucknow/640/480"
+  },
+  {
+    "id": 83,
+    "name": "Chandigarh",
+    "country": "India",
+    "state": "Chandigarh",
+    "city": "Chandigarh",
+    "destination_type": "City",
+    "budget_inr": 10000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "City Sightseeing",
+      "Rooftop Dining",
+      "Live Music",
+      "Museum Visits",
+      "Shopping",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.4,
+    "description": "Chandigarh, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Chandigarh art & culture district",
+      "Chandigarh waterfront promenade",
+      "Chandigarh iconic skyline viewpoint",
+      "Chandigarh old town market"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/83-chandigarh/640/480"
+  },
+  {
+    "id": 84,
+    "name": "Pondicherry",
+    "country": "India",
+    "state": "Puducherry",
+    "city": "Pondicherry",
+    "destination_type": "City",
+    "budget_inr": 11000,
+    "budget_tier": "Mid-range",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Nightlife",
+      "Live Music",
+      "City Sightseeing",
+      "Street Food Tours",
+      "Local Markets",
+      "Rooftop Dining"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Pondicherry, Puducherry, India — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Pondicherry central business district",
+      "Pondicherry art & culture district",
+      "Pondicherry iconic skyline viewpoint",
+      "Pondicherry waterfront promenade"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/84-pondicherry/640/480"
+  },
+  {
+    "id": 85,
+    "name": "Dubai",
+    "country": "UAE",
+    "state": "Dubai",
+    "city": "Dubai",
+    "destination_type": "City",
+    "budget_inr": 90000,
+    "budget_tier": "Luxury",
+    "best_season": "Nov-Mar",
+    "activities": [
+      "Rooftop Dining",
+      "Shopping",
+      "Local Markets",
+      "Street Food Tours",
+      "City Sightseeing",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Desert",
+    "duration_days": 4,
+    "rating": 4.2,
+    "description": "Dubai, UAE — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Dubai waterfront promenade",
+      "Dubai iconic skyline viewpoint",
+      "Dubai central business district",
+      "Dubai art & culture district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/85-dubai/640/480"
+  },
+  {
+    "id": 86,
+    "name": "Singapore",
+    "country": "Singapore",
+    "state": "Singapore",
+    "city": "Singapore",
+    "destination_type": "City",
+    "budget_inr": 95000,
+    "budget_tier": "Luxury",
+    "best_season": "Feb-Apr",
+    "activities": [
+      "Street Food Tours",
+      "Nightlife",
+      "Local Markets",
+      "Shopping",
+      "Museum Visits",
+      "Live Music"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Singapore, Singapore — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Singapore waterfront promenade",
+      "Singapore iconic skyline viewpoint",
+      "Singapore central business district",
+      "Singapore art & culture district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/86-singapore/640/480"
+  },
+  {
+    "id": 87,
+    "name": "Bangkok",
+    "country": "Thailand",
+    "state": "Bangkok",
+    "city": "Bangkok",
+    "destination_type": "City",
+    "budget_inr": 50000,
+    "budget_tier": "Premium",
+    "best_season": "Nov-Feb",
+    "activities": [
+      "Rooftop Dining",
+      "Museum Visits",
+      "Street Food Tours",
+      "Shopping",
+      "Local Markets",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.3,
+    "description": "Bangkok, Thailand — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Bangkok iconic skyline viewpoint",
+      "Bangkok central business district",
+      "Bangkok art & culture district",
+      "Bangkok old town market"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/87-bangkok/640/480"
+  },
+  {
+    "id": 88,
+    "name": "Kuala Lumpur",
+    "country": "Malaysia",
+    "state": "Kuala Lumpur",
+    "city": "Kuala Lumpur",
+    "destination_type": "City",
+    "budget_inr": 55000,
+    "budget_tier": "Premium",
+    "best_season": "Dec-Feb",
+    "activities": [
+      "Rooftop Dining",
+      "City Sightseeing",
+      "Museum Visits",
+      "Street Food Tours",
+      "Local Markets",
+      "Nightlife"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 4,
+    "rating": 4.0,
+    "description": "Kuala Lumpur, Malaysia — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Kuala Lumpur waterfront promenade",
+      "Kuala Lumpur art & culture district",
+      "Kuala Lumpur central business district",
+      "Kuala Lumpur old town market"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/88-kuala/640/480"
+  },
+  {
+    "id": 89,
+    "name": "Tokyo",
+    "country": "Japan",
+    "state": "Tokyo",
+    "city": "Tokyo",
+    "destination_type": "City",
+    "budget_inr": 140000,
+    "budget_tier": "Luxury",
+    "best_season": "Mar-May",
+    "activities": [
+      "City Sightseeing",
+      "Rooftop Dining",
+      "Street Food Tours",
+      "Live Music",
+      "Shopping",
+      "Local Markets"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Tokyo, Japan — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Tokyo central business district",
+      "Tokyo art & culture district",
+      "Tokyo old town market",
+      "Tokyo iconic skyline viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/89-tokyo/640/480"
+  },
+  {
+    "id": 90,
+    "name": "Paris",
+    "country": "France",
+    "state": "Ile-de-France",
+    "city": "Paris",
+    "destination_type": "City",
+    "budget_inr": 150000,
+    "budget_tier": "Luxury",
+    "best_season": "Apr-Jun",
+    "activities": [
+      "Museum Visits",
+      "Rooftop Dining",
+      "Street Food Tours",
+      "Nightlife",
+      "Local Markets",
+      "City Sightseeing"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Paris, Ile-de-France, France — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Paris iconic skyline viewpoint",
+      "Paris central business district",
+      "Paris old town market",
+      "Paris waterfront promenade"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/90-paris/640/480"
+  },
+  {
+    "id": 91,
+    "name": "London",
+    "country": "United Kingdom",
+    "state": "England",
+    "city": "London",
+    "destination_type": "City",
+    "budget_inr": 160000,
+    "budget_tier": "Luxury",
+    "best_season": "May-Sep",
+    "activities": [
+      "Live Music",
+      "Shopping",
+      "Rooftop Dining",
+      "Street Food Tours",
+      "Nightlife",
+      "Local Markets"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.4,
+    "description": "London, England, United Kingdom — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "London old town market",
+      "London waterfront promenade",
+      "London central business district",
+      "London art & culture district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/91-london/640/480"
+  },
+  {
+    "id": 92,
+    "name": "New York",
+    "country": "USA",
+    "state": "New York",
+    "city": "New York City",
+    "destination_type": "City",
+    "budget_inr": 170000,
+    "budget_tier": "Luxury",
+    "best_season": "Apr-Jun",
+    "activities": [
+      "City Sightseeing",
+      "Rooftop Dining",
+      "Local Markets",
+      "Street Food Tours",
+      "Nightlife",
+      "Museum Visits"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.4,
+    "description": "New York, USA — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "New York waterfront promenade",
+      "New York old town market",
+      "New York art & culture district",
+      "New York iconic skyline viewpoint"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      },
+      {
+        "day": 4,
+        "plan": "Leisure morning, souvenir shopping, and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/92-new/640/480"
+  },
+  {
+    "id": 93,
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "state": "Hanoi",
+    "city": "Hanoi",
+    "destination_type": "City",
+    "budget_inr": 45000,
+    "budget_tier": "Premium",
+    "best_season": "Oct-Dec",
+    "activities": [
+      "Live Music",
+      "Shopping",
+      "Nightlife",
+      "City Sightseeing",
+      "Museum Visits",
+      "Street Food Tours"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Tropical",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Hanoi, Vietnam — A buzzing urban hub of culture, food and nightlife that never really switches off.",
+    "attractions": [
+      "Hanoi waterfront promenade",
+      "Hanoi central business district",
+      "Hanoi iconic skyline viewpoint",
+      "Hanoi art & culture district"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and explore the main downtown / market area in the evening."
+      },
+      {
+        "day": 2,
+        "plan": "Full-day city sightseeing covering top landmarks and museums."
+      },
+      {
+        "day": 3,
+        "plan": "Shopping, local street-food trail, and a rooftop dinner."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/93-hanoi/640/480"
+  },
+  {
+    "id": 94,
+    "name": "Varanasi",
+    "country": "India",
+    "state": "Uttar Pradesh",
+    "city": "Varanasi",
+    "destination_type": "Spiritual",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Ashram Stay",
+      "Satsang",
+      "River Rituals",
+      "Yoga Sessions",
+      "Aarti Ceremony",
+      "Pilgrimage Walks"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 3,
+    "rating": 4.4,
+    "description": "Varanasi, Uttar Pradesh, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Varanasi main temple/shrine",
+      "Varanasi riverfront ghats",
+      "Varanasi meditation caves",
+      "Varanasi pilgrim bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/94-varanasi/640/480"
+  },
+  {
+    "id": 95,
+    "name": "Rishikesh Ashrams",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Rishikesh",
+    "destination_type": "Spiritual",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Sep-Apr",
+    "activities": [
+      "Ashram Stay",
+      "Pilgrimage Walks",
+      "Meditation",
+      "Temple Visits",
+      "Aarti Ceremony",
+      "Yoga Sessions"
+    ],
+    "family_friendly": false,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": false,
+    "adventure_level": 1,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.1,
+    "description": "Rishikesh Ashrams, Uttarakhand, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Rishikesh Ashrams meditation caves",
+      "Rishikesh Ashrams main temple/shrine",
+      "Rishikesh Ashrams pilgrim bazaar",
+      "Rishikesh Ashrams ashram complex"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      },
+      {
+        "day": 4,
+        "plan": "Morning ritual bath / prayers and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/95-rishikesh/640/480"
+  },
+  {
+    "id": 96,
+    "name": "Amarnath / Pahalgam",
+    "country": "India",
+    "state": "Jammu & Kashmir",
+    "city": "Pahalgam",
+    "destination_type": "Spiritual",
+    "budget_inr": 20000,
+    "budget_tier": "Mid-range",
+    "best_season": "Jun-Aug",
+    "activities": [
+      "Pilgrimage Walks",
+      "Aarti Ceremony",
+      "Temple Visits",
+      "Ashram Stay",
+      "Meditation",
+      "Yoga Sessions"
+    ],
+    "family_friendly": false,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Alpine",
+    "duration_days": 3,
+    "rating": 4.1,
+    "description": "Amarnath / Pahalgam, Jammu & Kashmir, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Amarnath / Pahalgam meditation caves",
+      "Amarnath / Pahalgam ashram complex",
+      "Amarnath / Pahalgam pilgrim bazaar",
+      "Amarnath / Pahalgam riverfront ghats"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/96-amarnath/640/480"
+  },
+  {
+    "id": 97,
+    "name": "Pushkar",
+    "country": "India",
+    "state": "Rajasthan",
+    "city": "Pushkar",
+    "destination_type": "Spiritual",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "River Rituals",
+      "Ashram Stay",
+      "Temple Visits",
+      "Aarti Ceremony",
+      "Pilgrimage Walks",
+      "Meditation"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 1,
+    "rating": 3.9,
+    "description": "Pushkar, Rajasthan, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Pushkar ashram complex",
+      "Pushkar riverfront ghats",
+      "Pushkar meditation caves",
+      "Pushkar pilgrim bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/97-pushkar/640/480"
+  },
+  {
+    "id": 98,
+    "name": "Tirupati",
+    "country": "India",
+    "state": "Andhra Pradesh",
+    "city": "Tirupati",
+    "destination_type": "Spiritual",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Sep-Feb",
+    "activities": [
+      "Ashram Stay",
+      "Temple Visits",
+      "Satsang",
+      "Yoga Sessions",
+      "Pilgrimage Walks",
+      "River Rituals"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 1,
+    "rating": 4.1,
+    "description": "Tirupati, Andhra Pradesh, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Tirupati riverfront ghats",
+      "Tirupati main temple/shrine",
+      "Tirupati pilgrim bazaar",
+      "Tirupati meditation caves"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/98-tirupati/640/480"
+  },
+  {
+    "id": 99,
+    "name": "Shirdi",
+    "country": "India",
+    "state": "Maharashtra",
+    "city": "Shirdi",
+    "destination_type": "Spiritual",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Temple Visits",
+      "Satsang",
+      "Yoga Sessions",
+      "Meditation",
+      "Pilgrimage Walks",
+      "Ashram Stay"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Semi-Arid",
+    "duration_days": 1,
+    "rating": 4.0,
+    "description": "Shirdi, Maharashtra, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Shirdi pilgrim bazaar",
+      "Shirdi riverfront ghats",
+      "Shirdi ashram complex",
+      "Shirdi main temple/shrine"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/99-shirdi/640/480"
+  },
+  {
+    "id": 100,
+    "name": "Bodh Gaya",
+    "country": "India",
+    "state": "Bihar",
+    "city": "Gaya",
+    "destination_type": "Spiritual",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Ashram Stay",
+      "River Rituals",
+      "Meditation",
+      "Pilgrimage Walks",
+      "Temple Visits",
+      "Satsang"
+    ],
+    "family_friendly": false,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": false,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 1,
+    "rating": 4.4,
+    "description": "Bodh Gaya, Bihar, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Bodh Gaya riverfront ghats",
+      "Bodh Gaya pilgrim bazaar",
+      "Bodh Gaya ashram complex",
+      "Bodh Gaya meditation caves"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/100-bodh/640/480"
+  },
+  {
+    "id": 101,
+    "name": "Amritsar Golden Temple",
+    "country": "India",
+    "state": "Punjab",
+    "city": "Amritsar",
+    "destination_type": "Spiritual",
+    "budget_inr": 8000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Meditation",
+      "Ashram Stay",
+      "Temple Visits",
+      "Satsang",
+      "River Rituals",
+      "Pilgrimage Walks"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Continental",
+    "duration_days": 1,
+    "rating": 4.4,
+    "description": "Amritsar Golden Temple, Punjab, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Amritsar Golden Temple riverfront ghats",
+      "Amritsar Golden Temple ashram complex",
+      "Amritsar Golden Temple main temple/shrine",
+      "Amritsar Golden Temple meditation caves"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/101-amritsar/640/480"
+  },
+  {
+    "id": 102,
+    "name": "Haridwar",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Haridwar",
+    "destination_type": "Spiritual",
+    "budget_inr": 7000,
+    "budget_tier": "Budget",
+    "best_season": "Sep-Apr",
+    "activities": [
+      "Temple Visits",
+      "Meditation",
+      "Ashram Stay",
+      "Aarti Ceremony",
+      "Satsang",
+      "Yoga Sessions"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Subtropical",
+    "duration_days": 2,
+    "rating": 4.0,
+    "description": "Haridwar, Uttarakhand, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Haridwar meditation caves",
+      "Haridwar ashram complex",
+      "Haridwar pilgrim bazaar",
+      "Haridwar main temple/shrine"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/102-haridwar/640/480"
+  },
+  {
+    "id": 103,
+    "name": "Dwarka",
+    "country": "India",
+    "state": "Gujarat",
+    "city": "Dwarka",
+    "destination_type": "Spiritual",
+    "budget_inr": 9000,
+    "budget_tier": "Budget",
+    "best_season": "Oct-Mar",
+    "activities": [
+      "Aarti Ceremony",
+      "Pilgrimage Walks",
+      "Temple Visits",
+      "River Rituals",
+      "Yoga Sessions",
+      "Meditation"
+    ],
+    "family_friendly": true,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 1,
+    "weather": "Coastal",
+    "duration_days": 2,
+    "rating": 4.3,
+    "description": "Dwarka, Gujarat, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Dwarka main temple/shrine",
+      "Dwarka pilgrim bazaar",
+      "Dwarka riverfront ghats",
+      "Dwarka ashram complex"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/103-dwarka/640/480"
+  },
+  {
+    "id": 104,
+    "name": "Kedarnath",
+    "country": "India",
+    "state": "Uttarakhand",
+    "city": "Kedarnath",
+    "destination_type": "Spiritual",
+    "budget_inr": 15000,
+    "budget_tier": "Mid-range",
+    "best_season": "May-Oct",
+    "activities": [
+      "Meditation",
+      "Aarti Ceremony",
+      "Ashram Stay",
+      "River Rituals",
+      "Temple Visits",
+      "Pilgrimage Walks"
+    ],
+    "family_friendly": false,
+    "couple_friendly": false,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 4,
+    "weather": "Alpine",
+    "duration_days": 3,
+    "rating": 4.2,
+    "description": "Kedarnath, Uttarakhand, India — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Kedarnath riverfront ghats",
+      "Kedarnath main temple/shrine",
+      "Kedarnath meditation caves",
+      "Kedarnath pilgrim bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/104-kedarnath/640/480"
+  },
+  {
+    "id": 105,
+    "name": "Bhutan - Thimphu",
+    "country": "Bhutan",
+    "state": "Thimphu",
+    "city": "Thimphu",
+    "destination_type": "Spiritual",
+    "budget_inr": 60000,
+    "budget_tier": "Premium",
+    "best_season": "Mar-May",
+    "activities": [
+      "Ashram Stay",
+      "Aarti Ceremony",
+      "Pilgrimage Walks",
+      "Satsang",
+      "Yoga Sessions",
+      "Meditation"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Alpine",
+    "duration_days": 4,
+    "rating": 4.2,
+    "description": "Bhutan - Thimphu, Thimphu, Bhutan — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Bhutan - Thimphu meditation caves",
+      "Bhutan - Thimphu main temple/shrine",
+      "Bhutan - Thimphu ashram complex",
+      "Bhutan - Thimphu pilgrim bazaar"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      },
+      {
+        "day": 4,
+        "plan": "Morning ritual bath / prayers and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/105-bhutan/640/480"
+  },
+  {
+    "id": 106,
+    "name": "Kathmandu / Pokhara",
+    "country": "Nepal",
+    "state": "Bagmati",
+    "city": "Kathmandu",
+    "destination_type": "Spiritual",
+    "budget_inr": 35000,
+    "budget_tier": "Premium",
+    "best_season": "Oct-Nov",
+    "activities": [
+      "Aarti Ceremony",
+      "Satsang",
+      "River Rituals",
+      "Meditation",
+      "Ashram Stay",
+      "Pilgrimage Walks"
+    ],
+    "family_friendly": true,
+    "couple_friendly": true,
+    "solo_friendly": true,
+    "friends_friendly": true,
+    "adventure_level": 2,
+    "weather": "Temperate",
+    "duration_days": 4,
+    "rating": 4.4,
+    "description": "Kathmandu / Pokhara, Bagmati, Nepal — A serene destination steeped in devotion and ritual, drawing seekers of peace and pilgrims alike.",
+    "attractions": [
+      "Kathmandu / Pokhara meditation caves",
+      "Kathmandu / Pokhara pilgrim bazaar",
+      "Kathmandu / Pokhara ashram complex",
+      "Kathmandu / Pokhara main temple/shrine"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "plan": "Arrive and attend the evening aarti / prayer ceremony."
+      },
+      {
+        "day": 2,
+        "plan": "Visit the main temple/shrine complex; optional meditation or yoga session."
+      },
+      {
+        "day": 3,
+        "plan": "Explore nearby sacred sites and the local ashram district."
+      },
+      {
+        "day": 4,
+        "plan": "Morning ritual bath / prayers and departure."
+      }
+    ],
+    "image_url": "https://picsum.photos/seed/106-kathmandu/640/480"
+  }
+]
